@@ -1,0 +1,15 @@
+{
+  "name": "blockchainiq-ai-sdk-evidence-brief",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test test/client.test.mjs test/sdk.test.mjs",
+    "test:core": "node --test test/client.test.mjs",
+    "test:sdk": "node --test test/sdk.test.mjs",
+    "brief": "node src/cli.mjs"
+  },
+  "dependencies": {"ai": "5.0.0"}
+}

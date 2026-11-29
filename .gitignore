@@ -1,0 +1,9 @@
+node_modules/
+npm-cache/
+test-artifacts/
+artifacts/
+.env
+.env.*
+*authorization*.json
+*private*key*
+*.log
